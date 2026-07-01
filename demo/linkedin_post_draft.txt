@@ -1,0 +1,5 @@
+I rebuilt VibeForge AI Max — a fully local Gen Z culture intelligence OS.
+
+Upload an outfit/photo/post → local analyzer detects the aesthetic, palette, trend match, authenticity, resale potential and similar visual clusters.
+
+It also includes creator hooks, cringe detection, brand intelligence, resale radar, audience personas, trend graph and exportable reports — no APIs, no paid services, just a local Python + SQLite app.

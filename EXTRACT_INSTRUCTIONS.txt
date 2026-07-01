@@ -1,0 +1,1 @@
+Extract this ZIP inside your VibeForge-AI-Max-Lite folder. It will place files under assets/originals/.
